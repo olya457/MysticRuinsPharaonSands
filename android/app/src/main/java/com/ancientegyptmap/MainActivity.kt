@@ -1,4 +1,4 @@
-package com.mystic.ruins.pharaon.sands
+package com.ancientegyptmap
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
